@@ -22,12 +22,6 @@ function setupBrandLogos() {
     if (file) addLogo(node, file, 'technology-logo');
   }
 
-  const employer = document.querySelector('#project-agl .case-header .eyebrow');
-  if (employer?.textContent.toUpperCase().includes('ASCENS SERVICES')) {
-    employer.classList.add('employer-caption');
-    addLogo(employer, 'ascens-services.webp', 'employer-logo');
-  }
-
   const social = new Map([
     ['github.com', 'github-icon.svg'],
     ['www.linkedin.com', 'linkedin-icon.svg'],
